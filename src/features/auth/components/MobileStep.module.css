@@ -1,0 +1,15 @@
+/* MobileStep.module.css */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  font-family: var(--font-primary);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-xxl);
+  line-height: var(--line-height-loose);
+  letter-spacing: var(--letter-spacing-normal);
+  text-align: center;
+}

@@ -1,0 +1,31 @@
+/* it consists of those styles which are not tied to any component and can be resued anywhere */
+
+:root {
+  /* Font family */
+  --font-primary: "Poppins", sans-serif;
+
+  /* Font weights */
+  --font-weight-medium: 500;
+
+  /* Font sizes */
+  --font-size-label: 18px;
+
+  /* Line heights */
+  --line-height-label: 1.68;
+
+  /* Colors */
+  --color-text-primary: #000000;
+  --color-primary: #ff6e00;
+  --color-primary-hover: #4338ca;
+  --color-secondary: #6b7280;
+  --color-secondary-hover: #4b5563;
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-text-light: #ffffff;
+
+  /* spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+}

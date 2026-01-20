@@ -1,0 +1,14 @@
+.label {
+  font-style: Medium;
+  letter-spacing: 0%;
+  font-family: var(--font-primary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-label);
+  line-height: var(--line-height-label);
+  color: var(--color-text-primary);
+}
+
+.input {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
